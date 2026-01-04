@@ -1,0 +1,9 @@
+# Node
+node_modules/
+
+# Env
+.env
+.env.local
+.env.*
+# Local backups
+.env.bak

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ConvoAI — Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="main-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h3>ConvoAI</h3>
+        <button id="newChatBtn" title="New Chat">+ New Chat</button>
+      </div>
+      <ul id="chatList" class="chat-list"></ul>
+    </aside>
+
+    <!-- Main chat area -->
+    <section class="app-container">
+      <header class="header">
+        <div class="title">ConvoAI</div>
+        <button id="modeToggle" class="toggle-btn">🧠 Mental Map:OFF</button>
+      </header>
+
+      <main id="chatArea" class="chat-area"></main>
+
+      <div class="input-bar">
+        <input id="userInput" placeholder="Type your message..." autocomplete="off" />
+        <button id="sendBtn">Send</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
